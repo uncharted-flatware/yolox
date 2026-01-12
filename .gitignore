@@ -226,3 +226,8 @@ events.out.tfevents*
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# ignore model artifacts
+*.onnx
+*.mlpackage
+*.tar.gz
