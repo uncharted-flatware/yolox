@@ -24,6 +24,17 @@ parameters and export targets.
 pip install pixeltable-yolox
 ```
 
+Alternatively, this repo now supports `uv` dependancy management. So, a python virtual environment with the needed dependancies 
+can be created using this command from the root directory
+
+```bash
+uv sync --dev
+```
+
+### Export models to ONNX
+
+See the ONNX export guide for detailed instructions and examples: [Exporting to ONNX](README_onnx.md).
+
 ### Inference
 
 ```python
@@ -91,7 +102,7 @@ yolox train -h
 ### Separate Module/Processor Steps
 
 To separate out the Pytorch module from image pre- and post-processing during inference (as is typical in the Hugging
-Face transformers API):
+ Face transformers API):
 
 ```python
 module = YoloxModule.from_pretrained("yolox_s")
@@ -155,8 +166,7 @@ check out the [contributors' guide](https://github.com/pixeltable/pixeltable-yol
 ## In memory of Dr. Jian Sun
 
 Without the guidance of [Dr. Jian Sun](https://scholar.google.com/citations?user=ALVSZAYAAAAJ), YOLOX would not have
-been released and open sourced to the community.
-The passing away of Dr. Sun is a huge loss to the Computer Vision field. We add this section here to express our
+been released and open sourced to the community. The passing away of Dr. Sun is a huge loss to the Computer Vision field. We add this section here to express our
 remembrance and condolences to Dr. Sun.
 It is hoped that every AI practitioner in the world will stick to the belief of "continuous innovation to expand
 cognitive boundaries, and extraordinary technology to achieve product value" and move forward all the way.
