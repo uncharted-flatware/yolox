@@ -31,9 +31,9 @@ can be created using this command from the root directory
 uv sync --dev
 ```
 
-### Export models to ONNX
+### Export models to ONNX or CoreML Package
 
-See the ONNX export guide for detailed instructions and examples: [Exporting to ONNX](README_onnx.md).
+See the ONNX / CoreML exporting guide for detailed instructions and examples: [Exporting YOLOX](README_export.md).
 
 ### Inference
 
