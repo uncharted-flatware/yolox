@@ -42,7 +42,7 @@ def make_parser():
         action="store_true",
         help="whether the input shape should be dynamic or not",
     )
-    parser.add_argument("--onnxsim", action="store_false", help="simplify onnx or not")
+    parser.add_argument("--onnxsim", action="store_true", help="simplify onnx or not")
     parser.add_argument(
         "--decode-in-inference", action="store_true", help="decode in inference or not"
     )
