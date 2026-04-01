@@ -28,18 +28,18 @@ And, for custom YOLOX models using `export_onnx_custom.py`,
 
 ### Example: export a pretrained model
 
-To export a "small" size YOLOX model to ONNX
+To export a "small" size YOLOX model to ONNX, with 16-bit precision and opset 12
 ```bash
-uv run python yolox/cli/export_onnx.py --name yolox_s --onnx-name yolox_s_exported.onnx
+uv run python yolox/cli/export_onnx.py --name yolox_s --onnx-name yolox_s_16_o12_exported.onnx --dynamic --half --keep-io --opset 12
 ```
 
 ### Example: export a custom single-class model
 
 To export a "small" size custom, single-class YOLOX model to ONNX
-(as used in the OC-Sort tracker system)
+(as used in the OC-Sort tracker system), with 16-bit precision and opset 12
 ```bash
-uv run python yolox/cli/export_onnx_custom.py --name yolox_s --onnx-name yolox_s_custom_exported.onnx \
-    --weights-path path\to\custom\yolox\weights.pth --yolox-size small
+uv run python yolox/cli/export_onnx_custom.py --name yolox_s --onnx-name yolox_s_custom_16_o12_exported.onnx \
+    --dynamic --half --keep-io --opset 12 --weights-path path\to\custom\yolox\weights.pth --yolox-size small
 ```
 
 __Note:__ the custom YOLOX weights used in the OC-Sort system can be found [here](https://github.com/emirhanbayar/Fast-Deep-OC-SORT)
